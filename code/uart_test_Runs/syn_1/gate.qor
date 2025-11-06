@@ -1,0 +1,80 @@
+-----------------------------------------------------------
+| QoR metrics               |         value               |
+-----------------------------------------------------------
+| Timing                    |                             |
+|     Setup WNS             |       -25152                |
+|     Setup TNS             |      -938254                |
+|     Num of violated S-EP  |           52                |
+|     Hold WNS              |          507                |
+|     Hold TNS              |            0                |
+|     Num of violated H-EP  |            0                |
+-----------------------------------------------------------
+| Utilization               |                             |
+|     #registers            |         1037                |
+|     #luts                 |         1747                |
+|     #lut1                 |           21                |
+|     #lut1(~A)             |           21                |
+|     #slices               |          638                |
+|     slices percentage     |        6.51%                |
+|     #RAMs                 |            0                |
+|     #DSPs                 |            3                |
+|     #f7mux                |        0.00%                |
+|     #MACROs               |          136                |
+|     #insts in MACRO       |          638                |
+-----------------------------------------------------------
+| kept_net                  |                             |
+|     #syn_keep             |            0                |
+|     #keep_hier            |            0                |
+|     #dont_touch           |            0                |
+|     #mark_debug           |            0                |
+|     #max_fanout_keep      |            0                |
+|     #async_reg            |            0                |
+-----------------------------------------------------------
+| Top 10% datanet fanout#   |        38.47                |
+| dff(single fanout)->dff   |           29                |
+| dff(single fanout)->dram  |            0                |
+-----------------------------------------------------------
+| Over-quota path num*      |                             |
+|     DeriveClock           |           43                |
+|     Total                 |           43                |
+-----------------------------------------------------------
+| Rent**                    |                             |
+-----------------------------------------------------------
+Note*: Over-quota path shows the over-path-level-threshold path number of each clock.
+       The clock will not be shown if no path is with path level over the threshold.
+       The threshold is defined as worst path_margin / 800ps.
+Note**: Rent shows the rent exponent value of the modules whose rent value exceeds the threshold.
+        Only modules under top are reported, and the threshold is defined as 0.7.
+
+Over-quota Path Details
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+     Clock     |  Index  |  Budget(Period)  |  Level(Quota)  |                                                                                                                                  Cell Type List                                                                                                                                  |  Reason  |  Slack   
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  DeriveClock  |    1    |   19854(20000)   |     46(25)     |  SEQ,LUT2,LUT4,LUT2,ADDER,ADDER,LUT3,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT5,LUT5,LUT1,ADDER,ADDER,ADDER,ADDER,LUT4,LUT5,LUT4,LUT5,LUT5,SEQ   |  normal  |  -24556  
+               |    2    |   19854(20000)   |     46(25)     |     SEQ,LUT2,LUT4,LUT2,ADDER,ADDER,LUT3,ADDER,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT5,LUT4,LUT1,ADDER,ADDER,LUT2,LUT2,LUT5,LUT4,LUT5,SEQ      |  normal  |  -24171  
+               |    3    |   19854(20000)   |     45(25)     |  SEQ,LUT2,LUT4,LUT2,ADDER,ADDER,ADDER,LUT3,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT5,LUT5,LUT1,ADDER,ADDER,ADDER,ADDER,LUT4,LUT4,LUT4,LUT5,SEQ  |  normal  |  -23890  
+               |    4    |   19854(20000)   |     45(25)     |  SEQ,LUT2,LUT4,LUT2,ADDER,ADDER,ADDER,LUT3,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT5,LUT5,LUT1,ADDER,ADDER,ADDER,ADDER,LUT4,LUT4,LUT3,LUT5,SEQ  |  normal  |  -23890  
+               |    5    |   19854(20000)   |     45(25)     |  SEQ,LUT2,LUT4,LUT2,ADDER,ADDER,LUT3,ADDER,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT4,LUT2,ADDER,ADDER,LUT5,LUT4,LUT1,ADDER,ADDER,ADDER,ADDER,LUT3,LUT5,LUT5,LUT4,SEQ  |  normal  |  -23884  
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Note: Table only show top 5 paths for each clock group in default
+
+Logic Level Distribution
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Clock        |  Period            |  0    |  1    |  2   |  3    |  4    |  5    |  6    |  7    |  8  |  9  |  10  |  13  |  16  |  19  |  22  |  25  |  28  |  >=30
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  DeriveClock  |  20.000ns (50MHz)  |  655  |  222  |  82  |  264  |  353  |  315  |  136  |  164  |  1  |  4  |  4   |  3   |  3   |  3   |  3   |  3   |  3   |  629
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Hierarchical Rent Exponent Report
++-------------------------------------------------------------------------------------+
+|Inst                |Model                    |Rent     |Cell     |Pin     |Term     |
++-------------------------------------------------------------------------------------+
+|top                 |top                      |0.15     |3439     |14497   |14       |
+|  rs485_inst        |rs485_top_1              |0.41     |1198     |4782    |74       |
+|  uart_control_inst |uart_control_timer_pwm_2 |0.37     |2224     |9663    |78       |
++-------------------------------------------------------------------------------------+
+Note: Cell represents total number of cells inside module; Pin represents total number of pins
+      which have net connection inside module; Term represents total number of PIs and POs of module.
+      Rent represents the relationship between number of terms and number of cells in module.
+      A module with higher rent corresponds to highly connected logic and strong connectivity with others.
+Report gate stage QoR done.
+

@@ -1,0 +1,44 @@
+standard
+***Report Model: top Device: EG4S20BG256***
+
+IO Statistics
+#IO                        14   out of    188    7.45%
+  #input                    4
+  #output                  10
+  #inout                    0
+
+LUT Statistics
+#Total_luts              1747
+  #lut4                  1484
+  #lut5                   263
+  #lut6                     0
+  #lut5_mx41                0
+  #lut4_alu1b               0
+
+Utilization Statistics
+#lut                     3023   out of  19600   15.42%
+#reg                     1043   out of  19600    5.32%
+#bram                       0   out of     64    0.00%
+  #bram9k                   0
+  #fifo9k                   0
+#bram32k                    0   out of     16    0.00%
+#dsp                        3   out of     29   10.34%
+#pad                       14   out of    188    7.45%
+  #ireg                     2
+  #oreg                     7
+  #treg                     0
+#pll                        0   out of      4    0.00%
+#gclk                       0   out of     16    0.00%
+
+Report Hierarchy Area:
++-----------------------------------------------------------------------------------------+
+|Instance            |Module                 |lut     |ripple  |seq     |bram    |dsp     |
++-----------------------------------------------------------------------------------------+
+|top                 |top                    |2385    |638     |1052    |0       |3       |
+|  rs485_inst        |rs485_top              |679     |167     |519     |0       |0       |
+|    uart_rx_u       |uiuart_rx              |59      |21      |53      |0       |0       |
+|    uart_tx_u       |uiuart_tx              |86      |12      |29      |0       |0       |
+|  uart_control_inst |uart_control_timer_pwm |1703    |471     |524     |0       |3       |
+|    uart_rx_inst    |uart_rx                |56      |5       |40      |0       |0       |
+|    uart_tx_inst    |uart_tx                |43      |12      |24      |0       |0       |
++-----------------------------------------------------------------------------------------+

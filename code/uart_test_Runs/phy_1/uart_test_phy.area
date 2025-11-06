@@ -1,0 +1,85 @@
+standard
+***Report Model: top Device: EG4S20BG256***
+
+IO Statistics
+#IO                        14   out of    188    7.45%
+  #input                    4
+  #output                  10
+  #inout                    0
+
+Utilization Statistics
+#lut                     3088   out of  19600   15.76%
+#reg                     1059   out of  19600    5.40%
+#le                      3220
+  #lut only              2161   out of   3220   67.11%
+  #reg only               132   out of   3220    4.10%
+  #lut&reg                927   out of   3220   28.79%
+#bram                       0   out of     64    0.00%
+  #bram9k                   0
+  #fifo9k                   0
+#bram32k                    0   out of     16    0.00%
+#dsp                        3   out of     29   10.34%
+#pad                       14   out of    188    7.45%
+  #ireg                     2
+  #oreg                     7
+  #treg                     0
+#pll                        0   out of      4    0.00%
+#gclk                       0   out of     16    0.00%
+
+
+Detailed IO Report
+
+     Name        Direction    Location    IOStandard    IOType    DriveStrength    PullType    PackReg  
+      clk          INPUT         R7        LVCMOS33      PAD           N/A          PULLUP      NONE    
+   rs485_rx        INPUT        G11        LVCMOS33      PAD           N/A          PULLUP      IREG    
+     rst_n         INPUT         A2        LVCMOS33      PAD           N/A          PULLUP      NONE    
+    uart_rx        INPUT        T15        LVCMOS33      PAD           N/A          PULLUP      IREG    
+    led_a3        OUTPUT         A3        LVCMOS33      PAD            4            NONE       OREG    
+     pwm0         OUTPUT        F13        LVCMOS33      PAD            8            NONE       NONE    
+     pwm1         OUTPUT        H13        LVCMOS33      PAD            8            NONE       NONE    
+     pwm2         OUTPUT        H14        LVCMOS33      PAD            8            NONE       NONE    
+    relay1        OUTPUT        J14        LVCMOS33      PAD            8            NONE       OREG    
+    relay2        OUTPUT        J13        LVCMOS33      PAD            8            NONE       OREG    
+    relay3        OUTPUT        K12        LVCMOS33      PAD            8            NONE       OREG    
+  rs485_de_re     OUTPUT        M14        LVCMOS33      PAD            8            NONE       OREG    
+   rs485_tx       OUTPUT        G12        LVCMOS33      PAD            8            NONE       OREG    
+    uart_tx       OUTPUT        R14        LVCMOS33      PAD            8            NONE       OREG    
+
+Report Clock Domain Luts:
+
+------------------------------------------------------------------------------------------------------------------
+  Index   |  Name         |  Frequency   |  LUT As Logic   |  LUT As Shifter   |  LUT As Dram   |  BRAM   |  DSP
+------------------------------------------------------------------------------------------------------------------
+  #1      |  DeriveClock  |  50MHz       |  1322           |  0                |  0             |  0      |  3
+------------------------------------------------------------------------------------------------------------------
+
+Clock Resource Statistics
+Index     ClockNet     Type               DriverType         Driver          Fanout
+#1        clk_dup_1    Global             io                 clk_syn_2.di    673
+
+Report Hierarchy Area:
++--------------------------------------------------------------------------------------------------+
+|Instance            |Module                 |le      |lut     |ripple  |seq     |bram    |dsp     |
++--------------------------------------------------------------------------------------------------+
+|top                 |top                    |3220    |2450    |638     |1068    |0       |3       |
+|  rs485_inst        |rs485_top              |916     |684     |167     |510     |0       |0       |
+|    uart_rx_u       |uiuart_rx              |88      |63      |21      |38      |0       |0       |
+|    uart_tx_u       |uiuart_tx              |102     |90      |12      |37      |0       |0       |
+|  uart_control_inst |uart_control_timer_pwm |2302    |1764    |471     |548     |0       |3       |
+|    uart_rx_inst    |uart_rx                |70      |60      |5       |39      |0       |0       |
+|    uart_tx_inst    |uart_tx                |54      |42      |12      |22      |0       |0       |
++--------------------------------------------------------------------------------------------------+
+
+
+DataNet Average Fanout:
+
+   Index     Fanout     Nets  
+    #1          1       2087  
+    #2          2       419   
+    #3          3       398   
+    #4          4       107   
+    #5        5-10      303   
+    #6        11-50     131   
+    #7       51-100      5    
+    #8       101-500     1    
+  Average     2.80            

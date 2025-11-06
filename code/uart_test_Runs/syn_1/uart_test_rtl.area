@@ -1,0 +1,41 @@
+standard
+***Report Model: top Device: EG4S20BG256***
+
+IO Statistics
+#IO                        14
+  #input                    4
+  #output                  10
+  #inout                    0
+
+Gate Statistics
+#Basic gates             7108
+  #and                   2506
+  #nand                     0
+  #or                    2100
+  #nor                      0
+  #xor                      0
+  #xnor                     0
+  #buf                      0
+  #not                    325
+  #bufif1                   0
+  #MX21                  1127
+  #FADD                     0
+  #DFF                   1050
+  #LATCH                    0
+#MACRO_ADD                328
+#MACRO_EQ                  60
+#MACRO_MULT                 2
+#MACRO_MUX                609
+
+Report Hierarchy Area:
++--------------------------------------------------------------------+
+|Instance            |Module                 |gates  |seq    |macros |
++--------------------------------------------------------------------+
+|top                 |top                    |6058   |1050   |390    |
+|  rs485_inst        |rs485_top              |4676   |521    |51     |
+|    uart_rx_u       |uiuart_rx              |33     |54     |15     |
+|    uart_tx_u       |uiuart_tx              |23     |29     |7      |
+|  uart_control_inst |uart_control_timer_pwm |1373   |529    |339    |
+|    uart_rx_inst    |uart_rx                |24     |41     |8      |
+|    uart_tx_inst    |uart_tx                |34     |25     |2      |
++--------------------------------------------------------------------+
